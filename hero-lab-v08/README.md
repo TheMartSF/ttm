@@ -1,1 +1,0 @@
-V0.8: approved hero correction, static campus labels, Growth section and interactive stacking plan. Floor areas and availability transcribed from supplied screenshot; verify before publication. Floor selection shows data only; no floorplan files or video supplied. Upload entire folder.
