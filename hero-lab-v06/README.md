@@ -1,0 +1,1 @@
+V0.6 — approved intro copy. Upload this folder to the repository root. V0.5 photographic treatment retained. First sentence preserved as supplied, pending client clarification. This is a hero experiment, not the full microsite.
