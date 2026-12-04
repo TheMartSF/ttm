@@ -1,0 +1,1 @@
+V0.4 — photographic globe. Upload this folder alongside earlier experiments. Single facade texture: TheMartSF4528. Pointer-driven spherical texture rotation; touch permits vertical page scrolling. Reduced motion disables animation. CSS fallback uses image positioning rather than true spherical rotation. Existing dusk reveal retained. Browser testing pending.
