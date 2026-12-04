@@ -1,1 +1,0 @@
-V0.10: fixes stacking plan floor widths and isolates ninth-floor skybridge from legacy hero CSS. Floorplan popup and PNG filenames unchanged. Upload entire folder. Verify availability data before publication. Browser rendering not tested.
