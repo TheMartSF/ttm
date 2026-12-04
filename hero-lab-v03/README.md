@@ -1,2 +1,0 @@
-# Perspective Lens V0.3
-Upload the entire hero-lab-v03 folder alongside hero-lab in the repository. Visit /ttm/hero-lab-v03/. Original hero layout and three spheres retained from V0.1; only largest sphere uses WebGL. Day and night photographs registered using feature matching and cropped to shared region. Slider and pointer control blend. Full dusk image below hero. This is a standalone test, not a replacement for root index. Browser/Vev testing still required. Only publish approved public photography.
