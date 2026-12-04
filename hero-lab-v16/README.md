@@ -9,3 +9,6 @@ V0.13 adds the approved conclusion and broker contacts. Closing animation plays 
 V0.14: replaces original Studio style with Mapbox Dark v11 and programmatic palette overrides; category-specific pins. Existing public token retained. No new Studio style needed. Live map rendering and layer appearance require review.
 
 V0.16: supplied SVG footer logos recolored warm white; closing word loop pauses offscreen and respects reduced motion.
+
+### V16 loading update
+Map and floorplan loading indicators replace initial placeholder text. Missing floorplans and unavailable maps show neutral fallback messages. Existing deployment folder retained.
