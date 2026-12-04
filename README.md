@@ -1,6 +1,6 @@
 # The Mart SF — OpenAI microsite prototype
 
-A responsive editorial microsite prototype inspired by the supplied Aether artboard: near-black surfaces, expressive serif italics, a restrained cyan/magenta/amber refraction accent, fine rules, and architectural grid motifs.
+A responsive editorial microsite prototype inspired by the supplied Aether artboard: near-black surfaces, expressive serif italics, a restrained cyan/magenta/amber refraction accent, fine rules, and architectural grid motifs. 
 
 ## Run locally
 
