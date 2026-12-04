@@ -1,0 +1,1 @@
+(()=>{const buttons=[...document.querySelectorAll('.floor')],detail=document.querySelector('.stack-detail');buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));detail.textContent=b.dataset.detail;}));})();
