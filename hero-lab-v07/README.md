@@ -1,1 +1,0 @@
-V0.7 — V0.6 hero unchanged; Spaces added with approved copy, annotated campus photo, hover/tap building outlines and timeline. Outlines are illustrative, not surveyed boundaries. Upload this folder as a separate preview.
